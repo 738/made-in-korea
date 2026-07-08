@@ -141,6 +141,9 @@
 - **[zsh-hangul](https://github.com/gomjellie/zsh-hangul)** by [gomjellie](https://github.com/gomjellie)<br>
   한영 전환의 지옥에서 벗어나서 광명찾자!
 
+- **[korean-marketing-skills](https://github.com/gugdongbag-eng/korean-marketing-skills)** by [gugdongbag-eng](https://github.com/gugdongbag-eng)<br>
+  범용 AI가 자주 틀리는 한국 마케팅 사실(네이버·카카오·배민·당근)을 정보통신망법·공식문서 출처로 못박은 Claude Code 스킬 9종
+
 ## Related projects
 
 - 🇦🇹 [made-in-austria](https://github.com/IonicaBizau/made-in-austria)
