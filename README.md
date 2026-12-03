@@ -141,6 +141,9 @@
 - **[zsh-hangul](https://github.com/gomjellie/zsh-hangul)** by [gomjellie](https://github.com/gomjellie)<br>
   한영 전환의 지옥에서 벗어나서 광명찾자!
 
+- **[Corvus](https://github.com/corvus-gateway/corvus)** by [corvus-gateway](https://github.com/corvus-gateway)<br>
+  Self-hosted reverse proxy with a built-in WAF, automatic IP bans, rate limits and a web console, in one Docker container
+
 ## Related projects
 
 - 🇦🇹 [made-in-austria](https://github.com/IonicaBizau/made-in-austria)
